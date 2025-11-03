@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Opportunity | 6100 Sefton Ave | Landmark Realty LLC</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary: #1a3a6c;
+            --secondary: #d4af37;
+            --accent: #2c5282;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --gray: #6c757d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-bottom: 2rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--dark);
+        }
+        
+        .btn-secondary:hover {
+            background: #c19d2e;
+        }
+        
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .logo-text span {
+            color: var(--secondary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 25px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 58, 108, 0.8), rgba(26, 58, 108, 0.9)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+        }
+        
+        .hero h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        .property-highlights {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .highlight {
+            background: rgba(255,255,255,0.1);
+            padding: 15px 25px;
+            margin: 0 10px;
+            border-radius: 4px;
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .highlight-value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .highlight-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        /* Overview Section */
+        .overview {
+            background: white;
+        }
+        
+        .overview-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .overview-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .overview-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .overview-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Financials Section */
+        .financials {
+            background: #f8f9fa;
+        }
+        
+        .financial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .financial-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            text-align: center;
+            border-top: 4px solid var(--primary);
+        }
+        
+        .financial-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 10px 0;
+        }
+        
+        .financial-label {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        .roi-highlight {
+            background: var(--primary);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .roi-highlight h3 {
+            color: white;
+        }
+        
+        .profit-breakdown {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .profit-item {
+            text-align: center;
+            margin: 10px;
+        }
+        
+        .profit-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+        
+        /* Gallery Section */
+        .gallery {
+            background: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            height: 250px;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 10px;
+            font-size: 0.9rem;
+        }
+        
+        /* Details Section */
+        .details-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .detail-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
+        .detail-card ul {
+            list-style: none;
+        }
+        
+        .detail-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .detail-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+        
+        .detail-card li:last-child {
+            border-bottom: none;
+        }
+        
+        .repair-list li:before {
+            content: "•";
+            color: var(--primary);
+        }
+        
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(rgba(26, 58, 108, 0.9), rgba(26, 58, 108, 0.95)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .cta h2 {
+            color: white;
+            border-bottom-color: var(--secondary);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: white;
+        }
+        
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        
+        .contact-details {
+            margin-top: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .contact-icon {
+            background: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: var(--secondary);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 15px;
+                justify-content: center;
+            }
+            
+            nav li {
+                margin: 0 10px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .highlight {
+                margin: 5px;
+                min-width: 120px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-text">Landmark <span>Realty</span></div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#financials">Financials</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#details">Details</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Value-Add Investment Opportunity</h1>
+            <p>6100 Sefton Ave, Baltimore, MD 21214</p>
+            <div class="property-highlights">
+                <div class="highlight">
+                    <div class="highlight-value">$160,000</div>
+                    <div class="highlight-label">Purchase Price</div>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-value">3</div>
+                    <div class="highlight-label">Bedrooms</div>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-value">1</div>
+                    <div class="highlight-label">Bathroom</div>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-value">$275,000</div>
+                    <div class="highlight-label">Est. ARV</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Overview -->
+    <section id="overview" class="overview">
+        <div class="container">
+            <h2>Property Overview</h2>
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h3>6100 Sefton Ave, Baltimore, MD 21214</h3>
+                    <p>This property presents an excellent value-add opportunity for investors seeking strong returns through renovation. The home is delivered vacant and ready for a complete rehab.</p>
+                    <p><strong>Key Updates Already Completed:</strong></p>
+                    <ul>
+                        <li>New roof installed in March</li>
+                        <li>Main water line to house replaced</li>
+                        <li>New water heater installed</li>
+                        <li>New furnace installed</li>
+                    </ul>
+                    <p>With these major systems already updated, your renovation budget can focus entirely on cosmetic improvements and layout enhancements that will maximize the property's value.</p>
+                    <a href="#contact" class="btn">Request Investor Package</a>
+                </div>
+                <div class="overview-image">
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Property exterior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Snapshot -->
+    <section id="financials" class="financials">
+        <div class="container">
+            <h2>Financial Snapshot</h2>
+            <div class="financial-grid">
+                <div class="financial-card">
+                    <h3>Purchase Price</h3>
+                    <div class="financial-value">$160,000</div>
+                    <div class="financial-label">Asking Price</div>
+                </div>
+                <div class="financial-card">
+                    <h3>After-Repair Value</h3>
+                    <div class="financial-value">$275,000</div>
+                    <div class="financial-label">Est. After Renovation</div>
+                </div>
+                <div class="financial-card">
+                    <h3>Repair Costs</h3>
+                    <div class="financial-value">$75,000</div>
+                    <div class="financial-label">Est. Renovation Budget</div>
+                </div>
+                <div class="financial-card">
+                    <h3>Potential Profit</h3>
+                    <div class="financial-value">$40,000</div>
+                    <div class="financial-label">Est. After All Costs</div>
+                </div>
+            </div>
+            <div class="roi-highlight">
+                <h3>Strong Investment Potential</h3>
+                <p>With an estimated $40,000 in profit after renovation costs, this property offers an excellent return on investment for the right investor.</p>
+                <div class="profit-breakdown">
+                    <div class="profit-item">
+                        <div class="profit-value">25%</div>
+                        <div>ROI</div>
+                    </div>
+                    <div class="profit-item">
+                        <div class="profit-value">16%</div>
+                        <div>Profit Margin</div>
+                    </div>
+                    <div class="profit-item">
+                        <div class="profit-value">$115K</div>
+                        <div>Value Add</div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-secondary">Get Full Pro-Forma</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Gallery -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Property Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Living room">
+                    <div class="gallery-caption">Spacious living area with renovation potential</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Kitchen">
+                    <div class="gallery-caption">Kitchen ready for complete modernization</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bedroom">
+                    <div class="gallery-caption">One of three bedrooms with good proportions</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bathroom">
+                    <div class="gallery-caption">Bathroom requiring complete renovation</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Backyard">
+                    <div class="gallery-caption">Backyard with landscaping opportunities</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Exterior">
+                    <div class="gallery-caption">Property exterior with new roof (March)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Details -->
+    <section id="details" class="details">
+        <div class="container">
+            <h2>Property Details</h2>
+            <div class="details-content">
+                <div class="detail-card">
+                    <h3>Property Features</h3>
+                    <ul>
+                        <li><strong>Address:</strong> 6100 Sefton Ave, Baltimore, MD 21214</li>
+                        <li><strong>Bedrooms:</strong> 3</li>
+                        <li><strong>Bathrooms:</strong> 1</li>
+                        <li><strong>Status:</strong> Delivered Vacant</li>
+                        <li><strong>Major Updates:</strong> New Roof (March), New Water Line, New Water Heater, New Furnace</li>
+                    </ul>
+                </div>
+                <div class="detail-card">
+                    <h3>Recent Improvements</h3>
+                    <ul>
+                        <li>New roof installed in March</li>
+                        <li>Main water line to house replaced</li>
+                        <li>New water heater installed</li>
+                        <li>New furnace installed</li>
+                        <li>Property delivered completely vacant</li>
+                    </ul>
+                </div>
+                <div class="detail-card">
+                    <h3>Rehab Requirements - Interior</h3>
+                    <ul class="repair-list">
+                        <li>Complete interior renovation needed</li>
+                        <li>Kitchen modernization</li>
+                        <li>Bathroom renovation</li>
+                        <li>Flooring throughout</li>
+                        <li>Painting entire interior</li>
+                        <li>Possible layout optimization</li>
+                        <li>Window treatments</li>
+                        <li>Lighting fixtures</li>
+                    </ul>
+                </div>
+                <div class="detail-card">
+                    <h3>Rehab Requirements - Exterior</h3>
+                    <ul class="repair-list">
+                        <li>Significant landscape work needed</li>
+                        <li>Lawn restoration</li>
+                        <li>Garden bed definition</li>
+                        <li>Possible fence repair/replacement</li>
+                        <li>Driveway/walkway attention</li>
+                        <li>Exterior paint touch-ups</li>
+                        <li>Gutter cleaning/repair</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Invest?</h2>
+            <p>This value-add property won't last long in today's market. Contact us today to schedule a private showing and receive our complete investor package with detailed repair estimates and comp analysis.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn">Schedule a Showing</a>
+                <a href="#contact" class="btn btn-secondary">Request Investor Package</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Interested in this investment opportunity? Contact me directly for more information or to schedule a private showing.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                P
+                            </div>
+                            <div>
+                                <strong>Your Name</strong><br>
+                                Real Estate Broker<br>
+                                Landmark Realty LLC
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                @
+                            </div>
+                            <div>
+                                <strong>Email</strong><br>
+                                yourname@landmarkrealty.com
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                T
+                            </div>
+                            <div>
+                                <strong>Phone</strong><br>
+                                (555) 123-4567
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                W
+                            </div>
+                            <div>
+                                <strong>Website</strong><br>
+                                www.landmarkrealty.com
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="investment-inquiry">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Investment Interest</label>
+                            <select id="interest" name="interest">
+                                <option value="fix-and-flip">Fix and Flip</option>
+                                <option value="buy-and-hold">Buy and Hold</option>
+                                <option value="both">Both</option>
+                                <option value="exploring">Just Exploring</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your investment goals or any questions you have..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Landmark Realty LLC</h3>
+                    <p>Your trusted partner for real estate investments in the Baltimore area. We specialize in identifying and securing premium investment properties for our clients.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#overview">Property Overview</a></li>
+                        <li><a href="#financials">Financials</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#details">Property Details</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Investment Properties</a></li>
+                        <li><a href="#">Property Management</a></li>
+                        <li><a href="#">Market Analysis</a></li>
+                        <li><a href="#">Investment Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>123 Business Ave, Suite 100</li>
+                        <li>Baltimore, MD 21201</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Email: info@landmarkrealty.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Landmark Realty LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form submission handler
+        document.getElementById('investment-inquiry').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your inquiry! We will contact you shortly with the investor package.');
+            // In a real implementation, you would send the form data to a server
+            this.reset();
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
